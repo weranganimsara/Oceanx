@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#050907">
@@ -167,10 +167,102 @@ body{transition:background-color .7s}
   .package-select-list{grid-template-columns:1fr;padding:12px}
   .package-select-list label{min-height:54px}
 }
-\n</style>\n</head>
+</style>
+<style id="ocean-x-redesign">
+/* OCEAN X refreshed visual design */
+:root{
+ --bg:#030806;--panel:#09140e;--panel2:#0d1d13;
+ --green:#49ff9a;--green2:#00d878;--mint:#b9ffd9;
+ --line:rgba(90,255,160,.19);--shadow:0 24px 70px rgba(0,0,0,.42);
+}
+body{
+ background:
+  radial-gradient(ellipse at 8% 8%,rgba(0,216,120,.12),transparent 32%),
+  radial-gradient(ellipse at 92% 38%,rgba(30,130,255,.075),transparent 30%),
+  #030806;
+}
+.wrap{width:min(1200px,calc(100% - 36px))}
+.topbar{background:rgba(3,8,6,.78);border-bottom:1px solid rgba(73,255,154,.17)}
+.nav{height:82px}
+.brand{gap:14px}
+.brand span{font-size:16px;letter-spacing:.12em}
+.logo{border-radius:14px!important}
+.navlinks a{font-weight:700;transition:color .2s}
+.btn{border-radius:14px;padding:13px 19px;letter-spacing:.01em}
+.btn.primary{background:linear-gradient(135deg,#78ffb5,#14e986 55%,#00c96b);box-shadow:0 8px 30px rgba(0,216,120,.22)}
+.btn.primary:hover{box-shadow:0 14px 40px rgba(0,216,120,.32)}
+.social-top{background:linear-gradient(90deg,#041009,#0a2415 50%,#041009);border-bottom-color:rgba(73,255,154,.24)}
+.social-link{border-radius:14px;background:rgba(255,255,255,.035)}
+.hero{padding:96px 0 84px}
+.hero:before{width:650px;height:650px;background:rgba(0,216,120,.09);filter:blur(100px)}
+.hero-grid{gap:64px}
+.eyebrow{background:rgba(73,255,154,.07);border-color:rgba(73,255,154,.25);padding:9px 14px}
+h1{font-size:clamp(46px,7vw,86px);letter-spacing:-.065em}
+h1 em{background:linear-gradient(100deg,#8dffc0,#2cff91 50%,#00d878);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.hero p{font-size:17px;line-height:1.8}
+.visual{min-height:460px}
+.orb{width:min(410px,86vw);border-color:rgba(73,255,154,.28);box-shadow:inset 0 0 80px rgba(73,255,154,.08),0 0 100px rgba(0,216,120,.09)}
+.float-card{border-radius:18px;border-color:rgba(73,255,154,.27);background:rgba(6,17,10,.88)}
+section{padding:88px 0}
+.section-head{margin-bottom:42px}
+.section-head h2{font-size:clamp(32px,4.5vw,52px);letter-spacing:-.055em}
+.section-head p{line-height:1.8}
+.package{border-radius:24px;padding:27px 23px;backdrop-filter:blur(12px)}
+.package h3{font-size:25px;letter-spacing:-.04em}
+.package .desc{line-height:1.7}
+.price{font-size:38px}
+.package .btn{border-radius:13px}
+.tabs{gap:10px}
+.tab{padding:11px 19px;border-radius:13px}
+.features{gap:18px}
+.feature{border-radius:22px;padding:27px;background:linear-gradient(145deg,rgba(14,29,19,.86),rgba(5,12,8,.92));transition:transform .25s,border-color .25s,background .25s}
+.feature-icon{border-radius:15px}
+.referral{border-radius:30px;padding:44px;background:radial-gradient(ellipse at 0 0,rgba(73,255,154,.1),transparent 45%),linear-gradient(135deg,#0c1b12,#050b07)}
+.reward-box{border-radius:24px}
+.dashboard{gap:20px}
+.dash-intro,.dash-panel{border-radius:24px;background:linear-gradient(145deg,#0b1910,#060c08);padding:30px}
+.stat{border-radius:17px}
+.support-card{border-radius:24px;padding:32px}
+.support-item{border-radius:17px}
+.order-step,.order-summary{border-radius:24px;padding:29px}
+.data-option span{border-radius:16px;padding:17px}
+.network-group{border-radius:17px}
+.network-group summary{padding:17px}
+.package-select-list label{border-radius:13px}
+.order-summary{background:linear-gradient(120deg,rgba(16,48,28,.98),rgba(5,13,8,.98))}
+.visitor-card{border-radius:32px;background:radial-gradient(ellipse at 50% 0,rgba(73,255,154,.12),transparent 60%),linear-gradient(145deg,#0b1b11,#050b07);border-color:rgba(73,255,154,.25)}
+.visitor-number{color:#d8ffe8;text-shadow:0 0 22px rgba(73,255,154,.3),0 0 55px rgba(0,216,120,.2)}
+.visitor-card h2{color:#d8ffe8}
+.visitor-caption{border-color:rgba(73,255,154,.3);color:#a9ffce;background:rgba(73,255,154,.07)}
+footer{background:rgba(2,6,4,.45)}
+.toast{border-radius:16px}
+@media(max-width:900px){
+ .hero{padding:72px 0 60px}
+ .hero-grid{gap:30px}
+ section{padding:68px 0}
+}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 28px)}
+ .nav{height:68px}
+ .hero{padding:58px 0 48px}
+ .hero-grid{gap:16px}
+ h1{font-size:clamp(42px,12vw,62px)}
+ .hero p{font-size:14px;line-height:1.75}
+ .visual{min-height:300px}
+ .orb{width:270px}
+ section{padding:56px 0}
+ .section-head{margin-bottom:28px}
+ .package{padding:23px;border-radius:21px}
+ .referral{padding:24px;border-radius:24px}
+ .order-step,.order-summary{padding:18px;border-radius:19px}
+ .visitor-card{padding:36px 16px;border-radius:24px}
+}
+</style>
+
+</head>
 <body>
 
-<div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div><canvas id="oceanParticles" aria-hidden="true"></canvas>
+<div class="pointer-glow" id="pointerGlow"></div><canvas id="oceanParticles" aria-hidden="true"></canvas>
 <header class="topbar">
  <div class="wrap nav">
   <a class="brand" href="#home" aria-label="OCEAN X VPN home">
@@ -385,7 +477,7 @@ function syncTopPackageCards(){
    const active=!!(selected && button && selected.value.startsWith(button.dataset.plan));
    card.classList.toggle("plan-selected",active);
    if(button){
-     button.textContent=active?"Selected ✓":"Buy Now ↗";
+     button.textContent=active?"SELECT ✔️":"SELECT";
      button.setAttribute("aria-pressed",active?"true":"false");
    }
  });
@@ -489,7 +581,7 @@ document.getElementById("submitOrder").addEventListener("click",(event)=>{
 \u{1F4E1} *Network:* ${network || "Selected network"}
 \u{1F680} *VPN Package:* ${vpnName}
 
-\u{2705} Please confirm & send activation details. Thank you! \u{1F64F}`;
+\u{2705} Please confirm & send activation details\u{2757}`;
  openWhatsApp(message);
 });
 updateOrderSummary();
@@ -497,13 +589,13 @@ syncTopPackageCards();
 
 
 // Mouse-following ocean glow + floating particles + 3D tilt
-(()=>{const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches,visual=document.querySelector('.visual'),canvas=document.getElementById('oceanParticles'),ctx=canvas.getContext('2d');if(fine&&!reduced){let busy=false,px=0,py=0;addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(busy)return;busy=true;requestAnimationFrame(()=>{document.documentElement.style.setProperty('--mx',px+'px');document.documentElement.style.setProperty('--my',py+'px');let r=visual?.getBoundingClientRect();if(r&&px>=r.left&&px<=r.right&&py>=r.top&&py<=r.bottom){let x=(px-r.left)/r.width-.5,y=(py-r.top)/r.height-.5;visual.style.transform=`rotateY(${x*8}deg) rotateX(${-y*7}deg)`}else if(visual)visual.style.transform='rotateY(0) rotateX(0)';busy=false})},{passive:true});document.addEventListener('pointerleave',()=>{if(visual)visual.style.transform='rotateY(0) rotateX(0)'})}if(!ctx||reduced)return;let w=0,h=0,d=1,ps=[];function resize(){d=Math.min(devicePixelRatio||1,1.5);w=innerWidth;h=innerHeight;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);ps=Array.from({length:Math.min(55,Math.max(18,Math.floor(w/25)))},()=>({x:Math.random()*w,y:Math.random()*h,z:.3+Math.random()*.7,r:.6+Math.random()*1.5,v:.12+Math.random()*.35}))}function draw(){ctx.clearRect(0,0,w,h);ps.forEach(p=>{p.y-=p.v;p.x+=Math.sin(p.y*.008)*.12;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}ctx.beginPath();ctx.arc(p.x,p.y,p.r*p.z,0,Math.PI*2);ctx.fillStyle=`rgba(73,255,151,${.15+p.z*.32})`;ctx.fill()});requestAnimationFrame(draw)}resize();addEventListener('resize',resize,{passive:true});draw()})();
+(()=>{const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches,visual=document.querySelector('.visual'),canvas=document.getElementById('oceanParticles'),ctx=canvas.getContext('2d');if(fine&&!reduced){let busy=false,px=0,py=0;addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(busy)return;busy=true;requestAnimationFrame(()=>{document.documentElement.style.setProperty('--mx',px+'px');document.documentElement.style.setProperty('--my',py+'px');let r=visual?.getBoundingClientRect();if(r&&px>=r.left&&px<=r.right&&py>=r.top&&py<=r.bottom){let x=(px-r.left)/r.width-.5,y=(py-r.top)/r.height-.5;visual.style.transform=`rotateY(${x*8}deg) rotateX(${-y*7}deg)`}else if(visual)visual.style.transform='rotateY(0) rotateX(0)';busy=false})},{passive:true});document.addEventListener('pointerleave',()=>{if(visual)visual.style.transform='rotateY(0) rotateX(0)'})}if(!ctx||reduced)return;let w=0,h=0,d=1,ps=[],shards=[],lastShard=0;function resize(){d=Math.min(devicePixelRatio||1,1.5);w=innerWidth;h=innerHeight;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);ps=Array.from({length:Math.min(55,Math.max(18,Math.floor(w/25)))},()=>({x:Math.random()*w,y:Math.random()*h,z:.3+Math.random()*.7,r:.6+Math.random()*1.5,v:.12+Math.random()*.35}))}function draw(){ctx.clearRect(0,0,w,h);ps.forEach(p=>{p.y-=p.v;p.x+=Math.sin(p.y*.008)*.12;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}ctx.beginPath();ctx.arc(p.x,p.y,p.r*p.z,0,Math.PI*2);ctx.fillStyle=`rgba(73,255,151,${.15+p.z*.32})`;ctx.fill()});shards.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.rot+=p.spin;p.life-=.025;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.beginPath();ctx.moveTo(-p.size*.6,-p.size*.35);ctx.lineTo(p.size*.75,-p.size*.2);ctx.lineTo(p.size*.1,p.size*.7);ctx.closePath();ctx.fillStyle=`rgba(110,255,184,${Math.max(0,p.life)*.8})`;ctx.shadowColor='rgba(73,255,154,.7)';ctx.shadowBlur=8;ctx.fill();ctx.restore()});shards=shards.filter(p=>p.life>0);requestAnimationFrame(draw)}if(fine||('ontouchstart'in window)){const burst=(x,y,count=5)=>{let now=performance.now();if(now-lastShard<24)return;lastShard=now;for(let i=0;i<count;i++){let a=Math.random()*Math.PI*2,speed=.7+Math.random()*2.4;shards.push({x:x+(Math.random()-.5)*12,y:y+(Math.random()-.5)*12,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed-0.5,size:2+Math.random()*4,rot:Math.random()*6.28,spin:(Math.random()-.5)*.18,life:.65+Math.random()*.35})}if(shards.length>180)shards.splice(0,shards.length-180)};addEventListener('pointermove',e=>{if(e.pointerType!=='touch')burst(e.clientX,e.clientY)},{passive:true});addEventListener('touchstart',e=>{for(const t of e.changedTouches)burst(t.clientX,t.clientY,9)},{passive:true});addEventListener('touchmove',e=>{for(const t of e.changedTouches)burst(t.clientX,t.clientY,4)},{passive:true})}resize();addEventListener('resize',resize,{passive:true});draw()})();
 
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 
 <style>
-#clickLightning{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9998;mix-blend-mode:screen;opacity:1}
+#clickLightning{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;mix-blend-mode:screen;opacity:.72}
 
 /* Top cards reflect the data package selected in the order builder */
 #packages .package.plan-selected{
@@ -537,7 +629,7 @@ document.getElementById("year").textContent=new Date().getFullYear();
 }
 
 </style>
-<canvas aria-hidden="true"></canvas>
+<canvas id="clickLightning"></canvas>
 <script>
 // Automatic background lightning only; no click or touch trigger
 (()=>{const c=document.getElementById('clickLightning'),g=c.getContext('2d');let W=0,H=0,D=1,bolts=[],flash=0;function fit(){D=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;g.setTransform(D,0,0,D,0,0)}fit();addEventListener('resize',fit,{passive:true});function bolt(x1,y1,x2,y2,steps=13,spread=32){let pts=[{x:x1,y:y1}];for(let i=1;i<steps;i++){let t=i/steps;pts.push({x:x1+(x2-x1)*t+(Math.random()-.5)*spread,y:y1+(y2-y1)*t+(Math.random()-.5)*spread})}pts.push({x:x2,y:y2});return pts}function stroke(pts,alpha,width){g.beginPath();g.moveTo(pts[0].x,pts[0].y);pts.slice(1).forEach(p=>g.lineTo(p.x,p.y));g.strokeStyle=`rgba(120,255,195,${alpha})`;g.lineWidth=width;g.shadowColor='#38ffad';g.shadowBlur=24;g.stroke();g.shadowBlur=0}
@@ -615,85 +707,28 @@ if (!configured) {
 }
 </script>
 
-</body>
-</html>
- aria-hidden="true"></canvas>
-<script>
-// Automatic background lightning only; no click or touch trigger
-(()=>{const c=document.getElementById('clickLightning'),g=c.getContext('2d');let W=0,H=0,D=1,bolts=[],flash=0;function fit(){D=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;g.setTransform(D,0,0,D,0,0)}fit();addEventListener('resize',fit,{passive:true});function bolt(x1,y1,x2,y2,steps=13,spread=32){let pts=[{x:x1,y:y1}];for(let i=1;i<steps;i++){let t=i/steps;pts.push({x:x1+(x2-x1)*t+(Math.random()-.5)*spread,y:y1+(y2-y1)*t+(Math.random()-.5)*spread})}pts.push({x:x2,y:y2});return pts}function stroke(pts,alpha,width){g.beginPath();g.moveTo(pts[0].x,pts[0].y);pts.slice(1).forEach(p=>g.lineTo(p.x,p.y));g.strokeStyle=`rgba(120,255,195,${alpha})`;g.lineWidth=width;g.shadowColor='#38ffad';g.shadowBlur=24;g.stroke();g.shadowBlur=0}
-// Random background lightning: fires automatically across the whole screen.
-function autoLightning(){if(document.visibilityState==='visible'){let x=Math.random()*W,y=Math.random()*H*.48,tx=Math.min(W-8,Math.max(8,x+(Math.random()-.5)*W*.42)),ty=Math.min(H-8,y+H*(.22+Math.random()*.62));let main=bolt(x,y,tx,ty,16,Math.min(58,W*.09));bolts.push({pts:main,life:.72});for(let i=3;i<main.length-2;i+=4){let p=main[i],q={x:Math.min(W-5,Math.max(5,p.x+(Math.random()-.5)*130)),y:Math.min(H-5,Math.max(5,p.y+(Math.random()-.5)*130))};bolts.push({pts:bolt(p.x,p.y,q.x,q.y,6,18),life:.55})}flash=.32;}setTimeout(autoLightning,1100+Math.random()*2600)}setTimeout(autoLightning,900);
-function frame(){g.clearRect(0,0,W,H);if(flash>0){g.fillStyle=`rgba(55,255,160,${flash*.045})`;g.fillRect(0,0,W,H);flash*=.72;if(flash<.03)flash=0}bolts.forEach(b=>{stroke(b.pts,b.life*.9,2.3);stroke(b.pts,b.life*.5,5);b.life-=.075});bolts=bolts.filter(b=>b.life>0);requestAnimationFrame(frame)}frame()})();
-</script>
 
-
-<script type="module">
-// OCEAN X VPN Google sign-in (Firebase Authentication).
-// Replace the placeholder values below with the Web App config from Firebase Console.
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
-import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
-
-const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  appId: "YOUR_FIREBASE_APP_ID"
-};
-const configured = Object.values(firebaseConfig).every(v => v && !v.startsWith("YOUR_"));
-const loginButton = document.getElementById("loginDemo");
-const logoutButton = document.getElementById("logoutGoogle");
-const authBadge = document.getElementById("authBadge");
-const welcomeTitle = document.getElementById("welcomeTitle");
-const authMessage = document.getElementById("authMessage");
-
-if (!configured) {
-  loginButton?.addEventListener("click", () => {
-    document.getElementById("toast").textContent = "Set up Firebase Authentication to enable Google sign-in.";
-    document.getElementById("toast").classList.add("show");
-  }, { once: true });
-} else {
-  const app = initializeApp(firebaseConfig);
-  const auth = getAuth(app);
-  const provider = new GoogleAuthProvider();
-  provider.setCustomParameters({ prompt: "select_account" });
-
-  window.oceanXGoogleLogin = async () => {
-    try { await signInWithPopup(auth, provider); }
-    catch (error) {
-      const message = error?.code === "auth/popup-closed-by-user" ? "Sign-in was cancelled." : "Google sign-in failed. Please try again.";
-      document.getElementById("toast").textContent = message;
-      document.getElementById("toast").classList.add("show");
-    }
-  };
-  window.oceanXGoogleLogout = async () => {
-    try { await signOut(auth); }
-    catch (_) {
-      document.getElementById("toast").textContent = "Could not sign out. Please try again.";
-      document.getElementById("toast").classList.add("show");
-    }
-  };
-
-  onAuthStateChanged(auth, user => {
-    if (user) {
-      authBadge.textContent = "SIGNED IN WITH GOOGLE";
-      welcomeTitle.textContent = "Welcome back,";
-      authMessage.textContent = user.displayName || user.email || "You are signed in to OCEAN X VPN.";
-      loginButton.textContent = "Signed in ✓";
-      loginButton.disabled = true;
-      logoutButton.style.display = "inline-flex";
-      const emailStat = document.getElementById("dashExpiry");
-      if (emailStat) emailStat.textContent = "Account linked";
-    } else {
-      authBadge.textContent = "GOOGLE SIGN-IN";
-      welcomeTitle.innerHTML = "Sign in to your<br>OCEAN X account.";
-      authMessage.textContent = "Use your Google account to securely sign in and access your customer dashboard.";
-      loginButton.textContent = "Continue with Google ↗";
-      loginButton.disabled = false;
-      logoutButton.style.display = "none";
-    }
-  });
+<style id="airtel-package-selection-tweak">
+/* Airtel package options: slightly larger and clearer selected state only */
+.network-group[data-network="Airtel"] .package-select-list label{
+  min-height:66px;
+  padding:15px 16px;
+  font-size:14px;
+  border-radius:14px;
 }
-</script>
+.network-group[data-network="Airtel"] .package-select-list label span{
+  font-size:14px;
+  line-height:1.45;
+}
+.network-group[data-network="Airtel"] .package-select-list label:has(input[type="radio"]:checked){
+  border-width:2px;
+  box-shadow:0 0 0 2px rgba(var(--accent-rgb),.16),0 10px 26px rgba(var(--accent-rgb),.12);
+}
+.network-group[data-network="Airtel"] .package-select-list input[type="radio"]:checked + span{
+  font-weight:900;
+  font-size:15px;
+}
+</style>
 
 </body>
 </html>
